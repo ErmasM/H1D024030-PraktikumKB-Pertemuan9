@@ -1,8 +1,8 @@
-# Praktikum 9 - Algoritma Genetika (Knapsack Problem)
+# Praktikum 9 - Algoritma Genetika
 
-**Nama:** Ermas Muhammad Syatafa
-**NIM:** H1D024030
-**Mata Kuliah:** Praktikum Kecerdasan Buatan (F)
+- **Nama:** Ermas Muhammad Syatafa
+- **NIM:** H1D024030
+- **Mata Kuliah:** Praktikum Kecerdasan Buatan (F)
 
 ## Deskripsi Singkat
 Repositori ini berisi implementasi **Algoritma Genetika** menggunakan bahasa pemrograman Python untuk menyelesaikan studi kasus **Knapsack Problem**. 
@@ -26,9 +26,10 @@ Setelah program dieksekusi selama 50 generasi, diperoleh hasil optimal sebagai b
 ### 1. Output Terminal
 Berdasarkan hasil eksekusi terbaik, program menemukan solusi optimal dengan memilih kombinasi **Barang1, Barang6, Barang7, Barang8, dan Barang9**. Total bobot dari kombinasi ini bernilai 47 (mendekati batas kapasitas maksimal 50), dengan pencapaian nilai *fitness* (profit) tertinggi sebesar **325**.
 
-c:\Users\HP\Pictures\Screenshots\Cuplikan layar 2026-05-25 193355.png
+<img width="634" height="666" alt="Cuplikan layar 2026-05-25 193355" src="https://github.com/user-attachments/assets/82f663ca-2bd6-4b5e-b8b6-519ccf62aee8" />
+
 
 ### 2. Grafik Perkembangan Fitness
 Visualisasi grafik menunjukkan fluktuasi dan peningkatan kualitas solusi seiring bertambahnya generasi. Garis biru merepresentasikan nilai fitness tertinggi pada setiap generasi. Berdasarkan grafik, program sempat menyentuh titik puncak profit (325) sebelum akhirnya melakukan konvergensi, menunjukkan bahwa algoritma mampu mengeksplorasi berbagai kemungkinan untuk menyimpan rekam jejak individu terbaik secara keseluruhan.
 
-c:\Users\HP\Pictures\Screenshots\Cuplikan layar 2026-05-25 193318.png
+<img width="1453" height="824" alt="Cuplikan layar 2026-05-25 193318" src="https://github.com/user-attachments/assets/fa27b082-8840-4af8-ac9a-a7d9488ad47c" />
